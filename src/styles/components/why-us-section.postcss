@@ -1,0 +1,115 @@
+/* Path: src/styles/components/why-us-section.postcss */
+
+.why-us-section {
+  @apply py-16 bg-h2m-green-50;
+}
+
+.why-us-content {
+  @apply flex flex-col gap-10 mb-10;
+}
+
+@media (min-width: 1024px) {
+  .why-us-content {
+    @apply flex-row items-start;
+  }
+  
+  .why-us-images {
+    @apply w-1/2 -ml-20;
+  }
+  
+  .why-us-info {
+    @apply w-1/2 ml-20;
+  }
+}
+
+/* 左側圖片區塊 */
+.why-us-images {
+  @apply relative flex justify-start;
+}
+
+.main-image {
+  @apply w-[500px] h-[500px] rounded-full -left-10 overflow-hidden border-[12px] mx-auto;
+  @apply border-white bg-white;
+}
+
+.secondary-image {
+  @apply w-[320px] h-[320px] rounded-full overflow-hidden absolute -bottom-12 right-12 border-[12px];
+  @apply border-white bg-white;
+  @apply right-16;
+}
+
+/* 圖片佔位符 */
+.image-placeholder {
+  @apply flex items-center justify-center;
+}
+
+.placeholder-text {
+  @apply text-gray-400 font-medium;
+}
+
+/* 右側內容區塊 */
+.why-us-header {
+  @apply flex items-center mb-6;
+}
+
+.why-us-header h2 {
+  @apply text-3xl font-bold text-h2m-blue-900 mr-4;
+}
+
+.why-us-description {
+  @apply mb-8 text-lg text-gray-600;
+}
+
+.why-us-info {
+  @apply px-8;
+}
+
+/* 特色列表 */
+.feature-list {
+  @apply space-y-8;
+}
+
+.feature-item {
+  @apply flex items-start gap-4;
+}
+
+.feature-icon {
+  @apply w-16 h-16 rounded-full bg-h2m-green-400 flex-shrink-0;
+  @apply flex items-center justify-center p-3;
+  box-shadow: 1px 3px 0px 1px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon img {
+  @apply w-full h-full object-contain;
+}
+
+.feature-content h3 {
+  @apply text-lg font-semibold text-h2m-green-500 mb-1;
+}
+
+.feature-content p {
+  @apply text-gray-600;
+}
+
+/* 底部卡片 */
+.info-cards {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-20 px-16;
+}
+
+.info-card {
+  @apply flex items-center gap-4 py-6 px-12 bg-white rounded-full;
+  box-shadow: 1px 5px 0px 2px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+  @apply w-16 h-16 bg-h2m-green-50/50 flex-shrink-0 border border-gray-200 rounded-xl p-1;
+  @apply flex items-center justify-center;
+}
+
+.card-icon img {
+  @apply w-full h-full object-contain;
+}
+
+.card-text {
+  @apply text-gray-700 text-sm;
+}

@@ -1,0 +1,98 @@
+/* Path: src/styles/utils/button.postcss */
+
+/* 通用按鈕樣式 */
+.btn-base {
+  @apply inline-flex items-center justify-center py-3 px-8 rounded-full font-semibold transition-all duration-200 text-center border border-transparent cursor-pointer;
+}
+
+/* 尺寸變體 */
+.btn-sm {
+  @apply py-2 px-6 text-sm;
+}
+
+.btn-lg {
+  @apply py-4 px-10 text-lg;
+}
+
+/* 漸層綠色按鈕 - 主要操作 (漸層需保留原CSS) */
+.btn-primary {
+  background: linear-gradient(to right, #8CC63F, #5D8C3D);
+  @apply text-white;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+  @apply shadow-md -translate-y-0.5;
+}
+
+.btn-primary:active {
+  filter: brightness(0.95);
+  @apply translate-y-0;
+}
+
+/* 漸層藍色按鈕 - 次要操作 (漸層需保留原CSS) */
+.btn-secondary {
+  background: linear-gradient(to right, #24B6BA, #0F3242);
+  @apply text-white;
+}
+
+.btn-secondary:hover {
+  filter: brightness(1.05);
+  @apply shadow-md -translate-y-0.5;
+}
+
+.btn-secondary:active {
+  filter: brightness(0.95);
+  @apply translate-y-0;
+}
+
+/* 綠色輪廓按鈕 - 例如 "TO VIEW MISSION" */
+.btn-outline {
+  @apply bg-white border border-[#8CC63F] text-gray-900;
+}
+
+.btn-outline:hover {
+  @apply bg-gray-50 shadow-sm;
+}
+
+/* 帶有圖標的按鈕 */
+.btn-with-icon {
+  @apply inline-flex items-center gap-2;
+}
+
+.btn-with-icon-left .icon {
+  @apply mr-2;
+}
+
+.btn-with-icon-right .icon {
+  @apply ml-2;
+}
+
+/* 全寬按鈕 */
+.btn-full {
+  @apply w-full;
+}
+
+/* 禁用狀態 */
+.btn-disabled, .btn-base:disabled {
+  @apply opacity-60 cursor-not-allowed pointer-events-none;
+}
+
+/* 投資按鈕 - INVESTMENT */
+.btn-investment {
+  background: linear-gradient(to right, var(--h2m-green-400), var(--h2m-green-600));
+  @apply text-white font-semibold tracking-wider uppercase px-6 py-2;
+}
+
+/* "TO VIEW MISSION" 按鈕 */
+.btn-view-mission {
+  @apply bg-white border border-[#8CC63F] text-gray-900;
+}
+
+.btn-view-mission .icon {
+  @apply text-[#8CC63F];
+}
+
+.btn-view-mission:hover {
+  @apply bg-gray-50 shadow-sm;
+}

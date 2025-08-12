@@ -1,0 +1,58 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    
+    /* Linting */
+    "strict": false,                /* 設為 false 放寬嚴格模式 */
+    "noUnusedLocals": false,        /* 允許未使用的本地變數 */
+    "noUnusedParameters": false,     /* 允許未使用的參數 */
+    "noFallthroughCasesInSwitch": true,
+    
+    /* Paths */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "openapi-studio/*": ["src/pages/OpenApiStudio/*"],
+
+      "openapi-config": ["src/pages/OpenApiStudio/config/index.ts"],
+
+      "openapi-components/*": ["src/pages/OpenApiStudio/components/*"],
+      "openapi-components": ["src/pages/OpenApiStudio/components/index.ts"],
+
+      "openapi-modals/*": ["src/pages/OpenApiStudio/modals/*"],
+      "openapi-modals": ["src/pages/OpenApiStudio/modals/index.ts"],
+
+      "openapi-views/*": ["src/pages/OpenApiStudio/views/*"],
+      "openapi-views": ["src/pages/OpenApiStudio/views/index.ts"],
+
+      "openapi-types/*": ["src/pages/OpenApiStudio/services/*"],
+      "openapi-types": ["src/pages/OpenApiStudio/services/index.ts"],
+
+      "openapi-hooks/*": ["src/pages/OpenApiStudio/hooks/*"],
+      "openapi-hooks": ["src/pages/OpenApiStudio/hooks/index.ts"],
+
+      "openapi-utils/*": ["src/pages/OpenApiStudio/utils/*"],
+      "openapi-utils": ["src/pages/OpenApiStudio/utils/index.ts"],
+
+      "openapi-layouts/*": ["src/pages/OpenApiStudio/layouts/*"],
+      "openapi-layouts": ["src/pages/OpenApiStudio/layouts/index.ts"],
+    },
+
+    /* Global type declarations */
+    "types": ["vite/client"],
+  },
+  "include": ["src", "src/global.d.ts", "src/**/*.ts", "src/**/*.d.ts"],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}

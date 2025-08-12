@@ -1,0 +1,90 @@
+/* Path: src/styles/components/about-section.postcss */
+
+/* About 區塊樣式 */
+.about-section {
+  @apply py-20 bg-white relative;
+}
+
+.about-section .container {
+  @apply max-w-6xl mx-auto px-10;
+}
+
+.about-content {
+  @apply flex flex-col gap-8;
+}
+
+@media (min-width: 1024px) {
+  .about-content {
+    @apply flex-row items-center;
+  }
+  
+  .about-left {
+    @apply w-5/12;
+  }
+  
+  .about-right {
+    @apply w-7/12;
+  }
+}
+
+/* 左側內容樣式 */
+.about-logo {
+  @apply w-24 h-24 mb-8;
+}
+
+.about-title {
+  @apply flex items-center mb-6;
+}
+
+.about-title h2 {
+  @apply text-3xl font-bold text-h2m-blue-900 mr-4;
+}
+
+.about-description {
+  @apply text-base leading-relaxed text-gray-600 mb-8;
+}
+
+/* 氫能項目列表樣式 */
+.hydrogen-projects {
+  @apply flex flex-col gap-6 mb-8;
+}
+
+.hydrogen-project-item {
+  @apply flex items-start gap-4;
+}
+
+.project-icon {
+  @apply w-16 h-16 flex-shrink-0;
+}
+
+.project-icon img {
+  @apply w-full h-full object-contain;
+}
+
+.project-content h3 {
+  @apply text-lg font-semibold text-h2m-green-500 mb-2;
+}
+
+.project-content p {
+  @apply text-sm text-gray-600 leading-relaxed;
+}
+
+/* CTA 按鈕區域 */
+.about-cta {
+  @apply mt-8;
+}
+
+/* 右側圖片樣式 */
+.about-image {
+  @apply w-full h-full rounded-2xl overflow-hidden;
+}
+
+.about-image img {
+  @apply w-full h-full object-cover;
+}
+
+@media (min-width: 1024px) {
+  .about-image {
+    @apply h-[500px];
+  }
+}

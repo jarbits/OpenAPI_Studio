@@ -1,0 +1,73 @@
+/* Path: src/styles/components/footer.postcss */
+
+.footer {
+  @apply relative bg-h2m-blue-900 text-white rounded-t-[50px] lg:rounded-t-[80px] mt-10;
+  @apply shadow-[0px_-4px_0px_0px_#51B9B2];
+}
+
+/* 頂部 Logo */
+.footer-logo {
+  @apply absolute top-2 left-1/2 transform -translate-x-1/2 -translate-y-1/2;
+  @apply w-[80px] h-[80px];
+}
+
+.footer-logo .logo {
+  @apply w-full h-full top-0 border-none bg-h2m-blue-400;
+}
+
+/* 主要內容區域 */
+.footer-container {
+  @apply container mx-auto px-8 lg:px-14 pt-14 pb-6 relative;
+}
+
+.footer-content {
+  @apply flex flex-row justify-between mb-12;
+}
+
+/* 左側連結 */
+.footer-links {
+  @apply mb-10 md:mb-0;
+}
+
+.footer-heading {
+  @apply text-xl font-bold mb-6;
+}
+
+.footer-nav {
+  @apply flex flex-col space-y-2;
+}
+
+/* 右側社交媒體 */
+.footer-social {
+  @apply mb-10 md:mb-0;
+}
+
+.social-nav {
+  @apply flex flex-col space-y-3;
+}
+
+.footer-link {
+  @apply text-gray-300 hover:text-white transition-colors flex items-center;
+}
+
+.social-icon {
+  @apply mr-2;
+}
+
+/* 底部分隔線和版權 */
+.footer-bottom {
+  @apply pt-1 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center;
+}
+
+.brand-name {
+  @apply text-2xl font-light italic mb-4 md:mb-0;
+  font-family: 'Palatino', serif;
+}
+
+.footer-legal {
+  @apply flex flex-wrap gap-6;
+}
+
+.legal-link {
+  @apply text-sm text-gray-400 hover:text-white transition-colors;
+}

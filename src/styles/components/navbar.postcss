@@ -1,0 +1,158 @@
+/* Path: src/styles/components/navbar.postcss */
+
+.navbar-container {
+  @apply relative z-50;
+}
+
+.navbar-inner {
+  @apply bg-cyan-950 text-white relative overflow-hidden;
+  @apply rounded-b-[50px];
+}
+
+.navbar {
+  @apply container relative px-10 py-4 flex justify-between items-center;
+}
+
+/* 左側導航 */
+.nav-left {
+  @apply hidden lg:flex items-center space-x-6;
+}
+
+/* 右側導航 */
+.nav-right {
+  @apply hidden lg:flex items-center space-x-6;
+}
+
+/* 通用導航項目樣式 */
+.nav-link {
+  @apply text-sm font-medium text-gray-200 tracking-wide transition-colors duration-200 uppercase;
+}
+
+.nav-link:hover {
+  @apply text-white;
+}
+
+.nav-link.active {
+  @apply text-h2m-green-400 font-semibold;
+}
+
+/* Logo 樣式 */
+.logo-container {
+  @apply absolute left-1/2 transform -translate-x-1/2;
+}
+
+.logo-link {
+  @apply block;
+}
+
+.logo {
+  @apply flex items-center justify-center w-16 h-16 bg-white rounded-full shadow-md;
+  position: relative;
+  top: 24px;
+  border: 3px solid white;
+}
+
+.logo-letter {
+  @apply text-2xl font-bold text-cyan-950;
+}
+
+/* 登入 / 帳戶按鈕 */
+.account-container {
+  @apply block;
+}
+
+.account-button:hover {
+  @apply bg-h2m-green-600;
+}
+
+.login-button-container,
+.account-button-container {
+  @apply md:absolute md:-bottom-[50px] md:-right-0 transition-all duration-300 ease-in-out;
+}
+
+.login-button-container {
+  @apply md:right-10;
+}
+
+/* .account-button-container:hover {
+  @apply md:-bottom-[55px];
+} */
+.login-button,
+.account-button {
+  @apply flex items-center px-2 py-1 bg-h2m-blue-900 rounded-md ;
+  @apply text-sm font-medium text-white;
+  @apply md:px-4 md:pt-1 md:py-2 md:rounded-b-[20px] md:rounded-t-none;
+  @apply md:shadow-[0px_4px_0px_0px_#e5e7eb] transition-all duration-300 ease-in-out;
+}
+
+.login-button-container:hover .login-button,
+.account-button-container:hover .account-button {
+  @apply bg-h2m-blue-800 md:shadow-[0px_6px_0px_0px_#e5e7eb];
+}
+
+.account-button.active {
+  @apply bg-h2m-green-600;
+}
+
+.login-button-popup,
+.account-button-popup {
+  @apply absolute right-0 mt-2 rounded-md overflow-hidden z-50;
+  @apply text-gray-500 shadow-lg bg-white ring-1 ring-black ring-opacity-5;
+}
+
+.account-button-popup {
+  @apply w-72;
+}
+
+.login-button-popup {
+  @apply w-56;
+}
+
+.login-button-popup-list {
+  @apply w-full text-left px-4 py-2 text-sm;
+  @apply text-gray-700 hover:bg-gray-100;
+}
+
+/* User Name / Email style */
+.user-name,
+.user-email {
+  @apply font-medium text-sm max-w-[150px] overflow-clip whitespace-nowrap text-ellipsis;
+}
+
+.login-button-container .user-name,
+.account-button-container .user-name {
+  @apply text-white;
+}
+
+.login-button-popup .user-name,
+.account-button-popup .user-name {
+  @apply text-gray-700;
+}
+
+/* 行動選單按鈕 */
+.mobile-menu-button {
+  @apply lg:hidden p-2 text-white;
+}
+
+/* 行動選單 */
+.mobile-menu {
+  @apply fixed inset-0 z-50 bg-cyan-950 bg-opacity-90 lg:hidden;
+  margin-top: 4rem;
+}
+
+.mobile-menu-items {
+  @apply flex flex-col p-6 space-y-4;
+}
+
+.mobile-menu-link {
+  @apply text-base font-medium text-gray-200 py-2 border-b border-gray-700;
+}
+
+.mobile-menu-link.active {
+  @apply text-h2m-green-400;
+}
+
+.mobile-account {
+  @apply pt-4;
+}
+

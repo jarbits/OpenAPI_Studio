@@ -1,0 +1,77 @@
+/* Path: src/styles/components/hero-section.postcss */
+
+.hero-section {
+  @apply pt-24 pb-16 relative bg-white overflow-hidden;
+}
+
+.hero-container {
+  /* @apply mx-auto; */
+}
+
+.hero-content {
+  @apply flex flex-col lg:flex-row items-center;
+}
+
+/* 左側文字內容 */
+.hero-text {
+  @apply lg:w-1/2 mb-10 lg:mb-0 z-10 lg:pl-12 px-8;
+}
+
+.hero-tag {
+  @apply text-h2m-green-500 font-medium text-lg mb-4;
+}
+
+.hero-title {
+  @apply text-2xl lg:text-4xl sm:text-5xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight;
+}
+
+.hero-description {
+  @apply text-lg text-gray-600 mb-8 max-w-xl;
+}
+
+.hero-buttons {
+  @apply flex flex-col sm:flex-row gap-4;
+}
+
+/* 右側圖片內容 */
+.hero-image-container {
+  @apply lg:w-1/2 z-10;
+  position: relative;
+}
+
+.hero-image {
+  @apply w-full h-auto relative;
+}
+
+/* 圖片佔位符 */
+.image-placeholder {
+  @apply flex items-center justify-center relative;
+}
+
+.image-placeholder img,
+.image-shadow {
+  @apply rounded-l-full;
+}
+
+.image-placeholder img {
+  @apply object-cover min-h-[500px];
+}
+
+.image-shadow {
+  @apply w-full h-full bg-gray-200 absolute z-[-1] top-3 left-2;
+}
+
+
+.placeholder-text {
+  @apply text-gray-400 font-medium;
+}
+
+/* 虛線裝飾元素 */
+/* .hero-section::before {
+  content: '';
+  @apply absolute bottom-0 right-0 bg-h2m-green-50;
+  width: 80%;
+  height: 85%;
+  border-top-left-radius: 50% 50%;
+  z-index: 0;
+} */

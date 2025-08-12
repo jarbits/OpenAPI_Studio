@@ -1,0 +1,147 @@
+/* Path: src/styles/layout.postcss */
+
+/* 共用版面配置樣式 */
+.nav-top-logo-container,
+.nav-top-logo {
+  @apply w-16 h-16 lg:w-20 lg:h-20;
+}
+
+.nav-top-logo-container {
+  @apply flex items-center justify-center rounded-full;
+  @apply border-2 border-gray-200 bg-gray-200 md:border-4;
+}
+.nav-top-logo {
+  @apply object-cover;
+}
+
+/* 區段 */
+.section {
+  @apply py-8;
+}
+
+.section-first-hasbg {
+  @apply relative pb-20 pt-40 -mt-24 overflow-hidden mb-10;
+}
+
+.section-last-hasbg {
+  @apply px-10 pt-24 pb-36 bg-h2m-green-50 -mb-28;
+}
+
+
+@media (min-width: 768px) {
+  .section {
+    @apply py-12;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    @apply py-16;
+  }
+}
+
+/* 通用標題結構 */
+.section-title {
+  @apply flex items-center justify-center mb-8 text-center;
+}
+
+.section-title h2 {
+  @apply text-3xl font-bold text-h2m-blue-900 px-4;
+}
+
+
+/* 卡片佈局 */
+.card {
+  @apply bg-white rounded-lg shadow overflow-hidden;
+}
+
+.card-content {
+  @apply p-6;
+}
+
+/* 圖片容器 */
+.img-container {
+  @apply w-full relative overflow-hidden;
+  padding-bottom: 56.25%; /* 16:9 長寬比 */
+}
+
+.img-container img {
+  @apply absolute top-0 left-0 w-full h-full object-cover;
+}
+
+/* 水平排列佈局 */
+.h2m-flex-layout {
+  @apply flex flex-col gap-6;
+}
+
+@media (min-width: 768px) {
+  .h2m-flex-layout {
+    @apply flex-row items-center;
+  }
+}
+
+/* 垂直置中 */
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+/* 網格布局 */
+.grid-layout {
+  @apply grid grid-cols-1 gap-6;
+}
+
+@media (min-width: 640px) {
+  .grid-layout {
+    @apply grid-cols-2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-layout {
+    @apply grid-cols-3;
+  }
+}
+
+@media (min-width: 1280px) {
+  .grid-layout {
+    @apply grid-cols-4;
+  }
+}
+
+.account-sidebar-container {
+  @apply grid grid-cols-12;
+  @apply p-4 bg-white rounded-lg shadow-md;
+}
+
+.account-info {
+  @apply grid grid-cols-5 mb-2 lg:mb-0;
+  @apply col-span-12 md:col-span-3;
+}
+
+.account-info-top {
+  @apply col-span-2 md:col-span-5 lg:col-span-2 mb-2;
+}
+
+.account-info-bottom {
+  @apply flex flex-col items-center px-2;
+  @apply col-span-3 justify-start;
+  @apply md:col-span-5 lg:col-span-3;
+}
+
+.account-nav {
+  @apply grid grid-cols-3 gap-2 col-span-12;
+  @apply md:col-span-9 lg:grid-cols-8 md:grid-cols-4;
+}
+
+.account-nav-list {
+  @apply flex flex-col justify-center items-center p-2 relative cursor-pointer;
+  @apply border border-h2m-green-100 rounded-xl;
+}
+
+.account-nav-list-lablel {
+  @apply text-sm;
+}
+
+.account-nav-list-icon {
+  @apply mb-2;
+}

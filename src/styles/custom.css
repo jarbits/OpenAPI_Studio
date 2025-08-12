@@ -1,0 +1,115 @@
+/* Path: src/styles/custom.css */
+
+/* 通用類名 */
+.h2m-container {
+  @apply container relative px-10;
+}
+
+/* 按鈕相關樣式 */
+.btn {
+  @apply px-4 py-2 rounded-md font-medium transition-colors;
+}
+
+.btn-primary {
+  @apply bg-teal-600 text-white hover:bg-teal-700;
+}
+
+.btn-secondary {
+  @apply border border-teal-600 text-teal-600 hover:bg-teal-50;
+}
+
+.btn-lg {
+  @apply px-6 py-3;
+}
+
+.btn-sm {
+  @apply px-3 py-1.5 text-sm;
+}
+
+/* 標題樣式 */
+.section-title {
+  @apply text-3xl font-bold text-gray-900 mb-4;
+}
+
+.section-subtitle {
+  @apply text-lg text-gray-600 mb-8 max-w-2xl mx-auto;
+}
+
+.title-divider {
+  @apply w-20 h-1 bg-h2m-blue-500 mx-auto mb-8;
+}
+
+/* 卡片樣式 */
+.card {
+  @apply bg-white p-6 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow;
+}
+
+.card-highlight {
+  @apply bg-teal-50 p-6 rounded-lg;
+}
+
+/* 表單元素 */
+.form-input {
+  @apply block w-full rounded-md border border-gray-300 px-3 py-2 focus:border-h2m-blue-500 focus:ring focus:ring-h2m-blue-500 focus:ring-opacity-50;
+}
+
+.form-label {
+  @apply block text-sm font-medium text-gray-700 mb-1;
+}
+
+.form-group {
+  @apply mb-4;
+}
+
+/* 頁面區塊 */
+.section {
+  @apply py-20;
+}
+
+.section-light {
+  @apply bg-white;
+}
+
+.section-dark {
+  @apply bg-cyan-950 text-white;
+}
+
+.section-alt {
+  @apply bg-gray-50;
+}
+
+/* 布局 */
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.grid-cols-auto-fit {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6;
+}
+
+/* 圖標容器 */
+.icon-circle {
+  @apply h-10 w-10 rounded-full flex items-center justify-center;
+}
+
+.icon-circle-primary {
+  @apply bg-teal-100 text-teal-600;
+}
+
+.icon-circle-light {
+  @apply bg-white text-teal-600;
+}
+
+/* 動畫效果 */
+.hover-lift {
+  @apply transition-transform hover:-translate-y-1;
+}
+
+/* 客製化漸層背景 */
+.bg-gradient-teal {
+  @apply bg-gradient-to-r from-h2m-blue-500 to-teal-600;
+}
+
+.bg-gradient-blue-teal {
+  @apply bg-gradient-to-r from-blue-500 to-h2m-blue-500;
+}

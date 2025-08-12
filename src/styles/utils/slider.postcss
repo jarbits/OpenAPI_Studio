@@ -1,0 +1,70 @@
+/* Path: src/styles/utils/slider.postcss */
+
+/* 可重用的滑動器樣式與功能 */
+
+.slider-container {
+  @apply relative w-full overflow-hidden;
+}
+
+.slider-track {
+  @apply flex transition-transform duration-300 ease-out;
+}
+
+/* 拖動效果 */
+.draggable {
+  @apply cursor-grab select-none;
+}
+
+.draggable:active {
+  @apply cursor-grabbing;
+}
+
+/* 隱藏滾動條但保持功能 */
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  -webkit-overflow-scrolling: touch; /* 平滑滾動效果 */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  @apply hidden;
+}
+
+/* 卡片樣式 */
+.slider-item {
+  @apply flex-none transition-all duration-300 ease-in-out;
+}
+
+.slider-item:hover {
+  @apply -translate-y-1;
+}
+
+/* 導航按鈕 */
+.slider-nav {
+  @apply flex justify-center mt-4 gap-2;
+}
+
+.slider-nav-button {
+  @apply w-10 h-10 rounded-full bg-white shadow flex items-center justify-center text-gray-500 transition-all duration-200;
+}
+
+.slider-nav-button:hover {
+  @apply bg-gray-100;
+}
+
+.slider-nav-button:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* 指示器點 */
+.slider-dots {
+  @apply flex justify-center mt-4 gap-2;
+}
+
+.slider-dot {
+  @apply w-2 h-2 rounded-full bg-gray-300 transition-all duration-200;
+}
+
+.slider-dot.active {
+  @apply bg-gray-600 scale-125;
+}

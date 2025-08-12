@@ -1,0 +1,92 @@
+/* Path: src/styles/components/service-section.postcss */
+
+/* 服務區塊基本佈局 */
+.service-section {
+  @apply py-12 bg-h2m-green-50;
+}
+
+.service-section .container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+/* 標題樣式 */
+.service-title {
+  @apply flex items-center justify-center mb-10 text-center;
+}
+
+.service-title h2 {
+  @apply text-3xl font-bold text-h2m-blue-900 px-4;
+}
+
+/* 服務卡片樣式 */
+.services-slider {
+  @apply overflow-x-auto cursor-grab py-2 px-4;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  -webkit-overflow-scrolling: touch; /* 平滑滾動效果 */
+  scroll-behavior: smooth;
+}
+
+.services-slider::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.services-wrapper {
+  @apply flex gap-4;
+}
+
+.service-card {
+  @apply flex-none bg-white rounded-lg border border-gray-100 shadow-sm overflow-hidden;
+  width: 100%;
+}
+
+.service-content {
+  @apply p-6 flex flex-col items-center;
+}
+
+.service-icon {
+  @apply flex justify-center items-center mb-4 w-32 h-32;
+  @apply bg-gray-100/50 border-2 border-gray-100 rounded-3xl p-3;
+}
+
+.service-icon img {
+  @apply max-w-full h-auto;
+}
+
+.service-card-title {
+  @apply mb-3 text-base font-semibold text-h2m-blue-900 text-center;
+}
+
+.service-description {
+  @apply text-sm text-gray-600 leading-relaxed;
+}
+
+/* CTA 按鈕樣式 */
+.service-cta {
+  @apply mt-8 text-center;
+}
+
+/* 響應式卡片寬度 */
+@media (min-width: 640px) {
+  .service-card {
+    width: 85%;
+  }
+}
+
+@media (min-width: 768px) {
+  .service-card {
+    width: 45%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .service-card {
+    width: 30%;
+  }
+}
+
+@media (min-width: 1280px) {
+  .service-card {
+    width: 23%;
+  }
+}

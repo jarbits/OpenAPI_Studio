@@ -1,0 +1,84 @@
+/* Path: src/styles/components/investment-section.postcss */
+
+/* 投資區塊基本樣式 */
+.investment-section {
+  @apply py-16 bg-white;
+}
+
+/* Tab 選項卡樣式 */
+.investment-tabs {
+  @apply flex justify-center flex-wrap gap-4 mb-12;
+}
+
+.investment-tab {
+  @apply relative px-4 py-2 text-base font-medium text-gray-600 bg-white/80 cursor-pointer transition-colors;
+  @apply w-1/4 overflow-ellipsis whitespace-break-spaces text-center;
+  @apply border rounded-lg;
+}
+
+.investment-tab:hover {
+  @apply text-h2m-green-500;
+}
+
+.investment-tab.active {
+  @apply text-h2m-green-500 font-semibold;
+}
+
+.tab-indicator {
+  @apply absolute -bottom-2 left-0 right-0 h-0.5 bg-h2m-green-500 mx-auto w-full;
+}
+
+/* 內容區域樣式 */
+.investment-content {
+  @apply flex flex-col gap-8 items-center;
+}
+
+@media (min-width: 1024px) {
+  .investment-content {
+    @apply flex-row items-start;
+  }
+  
+  .investment-image {
+    @apply w-1/2;
+  }
+  
+  .investment-details {
+    @apply w-1/2;
+  }
+}
+
+/* 左側圖片樣式 */
+.investment-image {
+  @apply w-full h-full overflow-hidden rounded-r-full;
+}
+
+.investment-image img {
+  @apply w-full h-full object-cover;
+}
+
+/* 右側內容樣式 */
+.investment-details {
+  @apply p-4 flex flex-col gap-6;
+}
+
+.investment-icon {
+  @apply w-20 h-20 bg-white rounded-lg p-2 shadow;
+}
+
+.investment-icon img {
+  @apply w-full h-full object-contain;
+}
+
+.investment-title {
+  @apply text-2xl font-semibold text-h2m-blue-900;
+}
+
+.investment-description {
+  @apply text-base leading-relaxed text-gray-600;
+}
+
+/* 按鈕區域 */
+.investment-actions {
+  @apply flex gap-4 flex-wrap mt-4;
+}
+

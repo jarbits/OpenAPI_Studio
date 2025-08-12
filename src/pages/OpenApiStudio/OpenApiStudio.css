@@ -1,0 +1,216 @@
+/* Path: src/pages/OpenApiStudio/OpenApiStudio.css */
+
+/* 全局樣式 */
+.swagger-explorer {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Dracula 主題語法高亮樣式 */
+.code-block-dracula {
+  background: #282a36;
+  color: #f8f8f2;
+  text-shadow: none;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.code-block-dracula .token.comment,
+.code-block-dracula .token.prolog,
+.code-block-dracula .token.doctype,
+.code-block-dracula .token.cdata {
+  color: #6272a4;
+}
+
+.code-block-dracula .token.punctuation {
+  color: #f8f8f2;
+}
+
+.code-block-dracula .namespace {
+  opacity: 0.7;
+}
+
+.code-block-dracula .token.property,
+.code-block-dracula .token.tag,
+.code-block-dracula .token.constant,
+.code-block-dracula .token.symbol,
+.code-block-dracula .token.deleted {
+  color: #ff79c6;
+}
+
+.code-block-dracula .token.boolean,
+.code-block-dracula .token.number {
+  color: #bd93f9;
+}
+
+.code-block-dracula .token.selector,
+.code-block-dracula .token.attr-name,
+.code-block-dracula .token.string,
+.code-block-dracula .token.char,
+.code-block-dracula .token.builtin,
+.code-block-dracula .token.inserted {
+  color: #50fa7b;
+}
+
+.code-block-dracula .token.operator,
+.code-block-dracula .token.entity,
+.code-block-dracula .token.url,
+.code-block-dracula .language-css .token.string,
+.code-block-dracula .style .token.string {
+  color: #f8f8f2;
+}
+
+.code-block-dracula .token.atrule,
+.code-block-dracula .token.attr-value,
+.code-block-dracula .token.keyword {
+  color: #ff79c6;
+}
+
+.code-block-dracula .token.function,
+.code-block-dracula .token.class-name {
+  color: #8be9fd;
+}
+
+.code-block-dracula .token.regex,
+.code-block-dracula .token.important,
+.code-block-dracula .token.variable {
+  color: #f1fa8c;
+}
+
+.code-block-dracula .token.important,
+.code-block-dracula .token.bold {
+  font-weight: bold;
+}
+
+.code-block-dracula .token.italic {
+  font-style: italic;
+}
+
+/* 行號樣式 */
+.code-block-dracula .line-number {
+  display: inline-block;
+  width: 2em;
+  user-select: none;
+  opacity: 0.5;
+  text-align: right;
+  margin-right: 1em;
+  color: #6272a4;
+}
+
+/* 特定語法高亮 - CURL 命令 */
+.code-block-dracula .token.command {
+  color: #ff5555;
+}
+
+.code-block-dracula .token.parameter {
+  color: #ffb86c;
+}
+
+.code-block-dracula .token.url {
+  color: #8be9fd;
+}
+
+/* 具體為 curl 命令的語法高亮 */
+.code-block-dracula .language-bash .token.function {
+  color: #ff5555; /* curl 命令為紅色 */
+}
+
+.code-block-dracula .language-bash .token.operator {
+  color: #ffb86c; /* 參數標識如 -X, -H 為橙色 */
+}
+
+.code-block-dracula .language-bash .token.string {
+  color: #50fa7b; /* 字符串為綠色 */
+}
+
+/* 捲動條樣式 */
+.swagger-explorer ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.swagger-explorer ::-webkit-scrollbar-track {
+  background: #3c3f58;
+  border-radius: 4px;
+}
+
+.swagger-explorer ::-webkit-scrollbar-thumb {
+  background: #6272a4;
+  border-radius: 4px;
+}
+
+.swagger-explorer ::-webkit-scrollbar-thumb:hover {
+  background: #8be9fd;
+}
+
+/* HTTP 方法標籤樣式 */
+.method-get {
+  background-color: rgba(97, 175, 254, 0.1);
+  color: rgb(97, 175, 254);
+}
+
+.method-post {
+  background-color: rgba(73, 204, 144, 0.1);
+  color: rgb(73, 204, 144);
+}
+
+.method-put {
+  background-color: rgba(252, 161, 48, 0.1);
+  color: rgb(252, 161, 48);
+}
+
+.method-delete {
+  background-color: rgba(249, 62, 62, 0.1);
+  color: rgb(249, 62, 62);
+}
+
+.method-patch {
+  background-color: rgba(80, 227, 194, 0.1);
+  color: rgb(80, 227, 194);
+}
+
+/* 狀態碼標籤樣式 */
+.status-200, .status-201, .status-204 {
+  background-color: rgba(73, 204, 144, 0.1);
+  color: rgb(73, 204, 144);
+}
+
+.status-400, .status-401, .status-403, .status-404 {
+  background-color: rgba(249, 62, 62, 0.1);
+  color: rgb(249, 62, 62);
+}
+
+.status-500, .status-502, .status-503, .status-504 {
+  background-color: rgba(249, 62, 62, 0.1);
+  color: rgb(249, 62, 62);
+}
+
+/* 複製按鈕動畫 */
+.copy-button {
+  transition: all 0.2s ease;
+}
+
+.copy-button:hover {
+  transform: scale(1.1);
+}
+
+.copy-button.copied {
+  color: #50fa7b;
+}
+
+/* 動畫過渡 */
+.fade-enter {
+  opacity: 0;
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transition: opacity 300ms;
+}
+
+.fade-exit {
+  opacity: 1;
+}
+
+.fade-exit-active {
+  opacity: 0;
+  transition: opacity 300ms;
+}
